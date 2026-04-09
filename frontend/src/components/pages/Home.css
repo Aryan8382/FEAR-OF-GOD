@@ -1,0 +1,213 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= */
+/* HERO */
+/* ================= */
+.hero {
+  width: 100%;
+  height: 100vh; /* full screen height */
+  background-image: url("https://fearofgod.com/cdn/shop/files/DESKTOP_3_x1800.jpg?v=1773422251");
+  background-size: cover;       /* full fill */
+  background-position: center;  /* center crop */
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-content {
+  position: absolute;
+  bottom: 6.5%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.hero-content button {
+  padding: 14px 100px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  font-size: 12px;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+/* ================= */
+/* TWO COLUMN */
+/* ================= */
+.two-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.two-column h2 {
+  font-size: 24px;
+  margin: 40px 0;
+  text-align: center;
+}
+
+.columns {
+  display: flex;
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.column {
+  flex: 1;
+}
+
+.column img {
+  width: 100%;
+  display: block;
+}
+
+.cta {
+  margin-top: 15px;
+  text-align: center;
+  padding: 12px;
+  border: 1px solid black;
+}
+.column a {
+  text-decoration: none;
+  color: inherit;
+}
+/* ================= */
+/* SINGLE IMAGE */
+/* ================= */
+.single-image {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  overflow: hidden;
+}
+
+.single-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner-buttons {
+  position: absolute;
+  bottom: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 14px 40px;
+  border: 1px solid white;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+/* ================= */
+/* EXTRA SMALL ( <480px ) */
+/* ================= */
+@media (max-width: 479px) {
+  .hero {
+    min-height: 100vh;
+    background: url("https://fearofgod.com/cdn/shop/files/MOBILE_5_x800@2x.jpg") center/cover no-repeat;
+  }
+
+  .columns {
+    flex-direction: column;
+  }
+
+  .banner-buttons {
+    flex-direction: column;
+    gap: 10px;
+    width: 90%;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* ================= */
+/* MOBILE (480–767) */
+/* ================= */
+@media (min-width: 480px) and (max-width: 767px) {
+  .columns {
+    flex-direction: column;
+  }
+
+  .hero {
+    min-height: 100vh;
+  }
+
+  .banner-buttons {
+    flex-direction: column;
+  }
+}
+
+/* ================= */
+/* TABLET (768–1024) */
+/* ================= */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .hero {
+    min-height: 90vh;
+  }
+
+  .columns {
+    gap: 1.5rem;
+  }
+
+  .btn {
+    padding: 12px 30px;
+  }
+}
+
+/* ================= */
+/* SMALL LAPTOP (1025–1280) */
+/* ================= */
+@media (min-width: 1025px) and (max-width: 1280px) {
+  .hero {
+    min-height: 85vh;
+  }
+
+  .columns {
+    max-width: 1000px;
+  }
+}
+
+/* ================= */
+/* LAPTOP (1281–1440) */
+/* ================= */
+@media (min-width: 1281px) and (max-width: 1440px) {
+  .hero {
+    min-height: 90vh;
+  }
+}
+
+/* ================= */
+/* LARGE SCREENS (1441+) */
+/* ================= */
+@media (min-width: 1441px) {
+  .hero {
+    min-height: 100vh;
+  }
+
+  .columns {
+    max-width: 1400px;
+  }
+}
